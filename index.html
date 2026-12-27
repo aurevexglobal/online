@@ -1172,7 +1172,7 @@
       }
 
       text.textContent = `${displayName} • ${masked} — ৳${amount.toLocaleString("en-BD", {maximumFractionDigits: 2})}`;
-      if (title) title.textContent = isReal ? "সফল উইথড্র" : "successful Withdraw";
+      if (title) title.textContent = isReal ? "সফল উইথড্র" : "Successful Withdraw";
       toast.classList.remove("hidden");
       if (approvedWithdrawHideTimer) clearTimeout(approvedWithdrawHideTimer);
       requestAnimationFrame(() => toast.classList.remove("translate-y-8", "opacity-0"));
